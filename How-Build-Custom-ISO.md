@@ -22,13 +22,8 @@ _For x64_
 _For x32_
 `cp -r ../operating-system/amd64 ./ && cp -r ../operating-system/i386 ./`
 
-6. Customize your configs
-config/archives
-config/hooks
-config/includes.binary
-config/includes.chroot_after_packages
-config/package-lists - > live.list.chroot: packages to live mode
-custom.list.chroot: your packages for installed system
+6. Customize your configs ([Help](https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html))
+
 
 7. Build ISO
 `sudo lb build`
