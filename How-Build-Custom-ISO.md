@@ -18,9 +18,9 @@ _For x32_
 
 5. Apply the configs
 _For x64_
-`cp -r ../operating-system/amd64 ./`
+`cp -r ../operating-system/amd64 ./config`
 _For x32_
-`cp -r ../operating-system/amd64 ./ && cp -r ../operating-system/i386 ./`
+`cp -r ../operating-system/amd64 ./config && cp -r ../operating-system/i386 ./config`
 
 6. Customize your configs ([Help](https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html))
 
