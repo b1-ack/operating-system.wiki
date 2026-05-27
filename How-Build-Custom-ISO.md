@@ -7,12 +7,15 @@ You need Debian 13+ based operating system.
 `git clone https://github.com/b1-ack/operating-system/`
 
 3. Choose architecture
+
 _For x64_
-cd operating-system/amd64
+`cd operating-system/amd64`
+
 _For x32_
-cd operating-system/i386
+`cd operating-system/i386`
+
 _For arm_
-cd operating-system/arm64
+`cd operating-system/arm64`
 
 4. Mark up the configs for assembly
 bash lb.sh
