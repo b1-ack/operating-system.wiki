@@ -1,3 +1,5 @@
+[**EN**] [[RU](https://github.com/b1-ack/operating-system/wiki/%D0%9A%D0%B0%D0%BA-%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C-%D0%A1%D0%B2%D0%BE%D0%B9-ISO)]
+
 You need Debian 13+ based operating system.
 
 1. Install live-build
