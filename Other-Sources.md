@@ -1,1 +1,0 @@
-[Go to B1ackWiki](https://wiki.b1ack.net/)
