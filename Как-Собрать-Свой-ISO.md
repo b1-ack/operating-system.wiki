@@ -20,11 +20,13 @@ _Для x32_
 _Для arm_
 
 4. Разметьте конфигурации для сборки
+
 `bash lb.sh`
 
 5. Настройте конфигурации под себя ([[Справка](https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html)](https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html))
 
 6. Соберите ISO
+
 `sudo lb build`
 
 7. По завершении вы получите файл `live-image-amd64.hybrid.iso`, `live-image-i386.hybrid.iso` или `live-image-arm64.hybrid.iso`.
