@@ -1,3 +1,5 @@
+[[EN](https://github.com/b1-ack/operating-system/wiki/How-Build-Custom-ISO)] [**RU**]
+
 Вам понадобится операционная система на базе Debian 13+.
 1. Установите live-build
 `sudo apt install -y git live-build`
